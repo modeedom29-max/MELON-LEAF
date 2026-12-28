@@ -10,7 +10,7 @@ files; `npm run build:web` copies them into the app's local web bundle.
 
 ## Set up
 
-Requirements: Node.js 22 or newer and Android Studio with the Android SDK for
+Requirements: Node.js 24 or newer and Android Studio with the Android SDK for
 local Android builds.
 
 ```sh
