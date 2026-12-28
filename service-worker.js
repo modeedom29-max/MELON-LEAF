@@ -2,6 +2,7 @@ const CACHE_NAME = "melon-leaf-shell-v1";
 const APP_SHELL = [
   "./",
   "./index.html",
+  "./customer.html",
   "./owner.html",
   "./styles.css",
   "./manifest.webmanifest",

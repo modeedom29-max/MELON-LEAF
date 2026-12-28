@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Melon Leaf</string>
-    <string name="title_activity_main">Melon Leaf</string>
+    <string name="app_name">Melon Leaf Owner</string>
+    <string name="title_activity_main">Melon Leaf Owner</string>
     <string name="package_name">com.melonleaf.kitchen</string>
     <string name="custom_url_scheme">com.melonleaf.kitchen</string>
 </resources>
